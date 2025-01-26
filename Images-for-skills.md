@@ -1,0 +1,1 @@
+Images should be sized **90x90 px**.
